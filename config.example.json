@@ -1,0 +1,14 @@
+{
+  "tables": [
+    {
+      "name": "customers",
+      "key_columns": ["id"],
+      "compare_columns": ["id", "name", "email", "balance"]
+    },
+    {
+      "name": "orders",
+      "key_columns": ["id"],
+      "compare_columns": ["id", "customer_id", "amount", "status"]
+    }
+  ]
+}
